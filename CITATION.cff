@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this 
+  file.
+title: physiology-medallion-sha256-initial
+type: software
+authors:
+- family-names: Mordaunt
+  given-names: Dylan
+  orcid: https://orcid.org/0000-0002-9775-0603
+repository-code: 
+  https://github.com/edithatogo/physiology-medallion-sha256-initial
+abstract: 'Reproducible public-data multimodal physiological research: rights-aware
+  source intake, typed medallion data, and independently qualified measurement benchmarks.
+  Research only.'
+license: Apache-2.0
